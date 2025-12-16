@@ -1,0 +1,515 @@
+{
+  "books": [{
+  "id": 1,
+  "title": "O Senhor dos Anéis: A Sociedade do Anel",
+  "author": "J.R.R. Tolkien",
+  "genre": "Fantasia",
+  "year": 1954,
+  "description": "A jornada inicial de Frodo para destruir o Um Anel.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8231856-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 2,
+  "title": "Harry Potter e a Pedra Filosofal",
+  "author": "J.K. Rowling",
+  "genre": "Fantasia",
+  "year": 1997,
+  "description": "A primeira aventura de Harry em Hogwarts.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/7984916-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 3,
+  "title": "O Nome do Vento",
+  "author": "Patrick Rothfuss",
+  "genre": "Fantasia",
+  "year": 2007,
+  "description": "A história de Kvothe contada por ele mesmo.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8235111-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 4,
+  "title": "Eragon",
+  "author": "Christopher Paolini",
+  "genre": "Fantasia",
+  "year": 2002,
+  "description": "A história do jovem que encontra um ovo de dragão.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/240726-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 5,
+  "title": "A Roda do Tempo: O Olho do Mundo",
+  "author": "Robert Jordan",
+  "genre": "Fantasia",
+  "year": 1990,
+  "description": "Um grupo de jovens descobre uma profecia perigosa.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/11153223-L.jpg",
+  "isFavorite": false
+},
+
+{
+  "id": 6,
+  "title": "Os Guardiões de Eldoria",
+  "author": "Lana Mirel",
+  "genre": "Fantasia",
+  "year": 2019,
+  "description": "Magos precisam impedir que uma entidade ancestral retorne.",
+  "coverUrl": "https://picsum.photos/200/300?random=91",
+  "isFavorite": false
+},
+{
+  "id": 7,
+  "title": "Reino Sombrio",
+  "author": "Darius Ventor",
+  "genre": "Fantasia",
+  "year": 2018,
+  "description": "Uma princesa luta contra forças necromânticas.",
+  "coverUrl": "https://picsum.photos/200/300?random=92",
+  "isFavorite": false
+},
+{
+  "id": 8,
+  "title": "A Canção das Runas",
+  "author": "Mira Solen",
+  "genre": "Fantasia",
+  "year": 2020,
+  "description": "Músicas mágicas capazes de moldar o mundo.",
+  "coverUrl": "https://picsum.photos/200/300?random=93",
+  "isFavorite": false
+},
+{
+  "id": 9,
+  "title": "Espadas de Orin",
+  "author": "Kailen Torak",
+  "genre": "Fantasia",
+  "year": 2016,
+  "description": "Guerreiros lendários despertam após séculos.",
+  "coverUrl": "https://picsum.photos/200/300?random=94",
+  "isFavorite": false
+},
+{
+  "id": 10,
+  "title": "Filhos do Dragão Celeste",
+  "author": "Ayumi Tanaka",
+  "genre": "Fantasia",
+  "year": 2021,
+  "description": "Irmãos descobrem sua linhagem dracônica.",
+  "coverUrl": "https://picsum.photos/200/300?random=95",
+  "isFavorite": false
+},
+
+{
+  "id": 11,
+  "title": "Duna",
+  "author": "Frank Herbert",
+  "genre": "Ficção Científica",
+  "year": 1965,
+  "description": "A ascensão de Paul Atreides em Arrakis.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8101354-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 12,
+  "title": "Neuromancer",
+  "author": "William Gibson",
+  "genre": "Ficção Científica",
+  "year": 1984,
+  "description": "O livro que criou o cyberpunk moderno.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/10587809-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 13,
+  "title": "Fundação",
+  "author": "Isaac Asimov",
+  "genre": "Ficção Científica",
+  "year": 1951,
+  "description": "A ciência que prevê o futuro da galáxia.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/11123684-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 14,
+  "title": "1984",
+  "author": "George Orwell",
+  "genre": "Distopia",
+  "year": 1949,
+  "description": "Um regime totalitário controla cada aspecto da vida.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/7222246-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 15,
+  "title": "Admirável Mundo Novo",
+  "author": "Aldous Huxley",
+  "genre": "Distopia",
+  "year": 1932,
+  "description": "Uma sociedade condicionada à felicidade obrigatória.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8771681-L.jpg",
+  "isFavorite": false
+},
+
+{
+  "id": 16,
+  "title": "Além das Estrelas",
+  "author": "Tarek Solis",
+  "genre": "Ficção Científica",
+  "year": 2020,
+  "description": "Uma nave encontra sinais alienígenas inesperados.",
+  "coverUrl": "https://picsum.photos/200/300?random=96",
+  "isFavorite": false
+},
+{
+  "id": 17,
+  "title": "Horizonte Mecânico",
+  "author": "Clara Venn",
+  "genre": "Ficção Científica",
+  "year": 2017,
+  "description": "Androides começam a desenvolver consciência.",
+  "coverUrl": "https://picsum.photos/200/300?random=97",
+  "isFavorite": false
+},
+{
+  "id": 18,
+  "title": "O Protocolo Ômega",
+  "author": "Rafael Morgens",
+  "genre": "Ficção Científica",
+  "year": 2022,
+  "description": "Uma experiência secreta ameaça a Terra.",
+  "coverUrl": "https://picsum.photos/200/300?random=98",
+  "isFavorite": false
+},
+
+{
+  "id": 19,
+  "title": "Orgulho e Preconceito",
+  "author": "Jane Austen",
+  "genre": "Romance",
+  "year": 1813,
+  "description": "Uma das histórias de amor mais famosas de todos os tempos.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8225269-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 20,
+  "title": "Como Eu Era Antes de Você",
+  "author": "Jojo Moyes",
+  "genre": "Romance",
+  "year": 2012,
+  "description": "A relação transformadora entre Louisa e Will.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8225631-L.jpg",
+  "isFavorite": false
+},
+
+{
+  "id": 21,
+  "title": "O Lago de Vidro",
+  "author": "Anna Bren",
+  "genre": "Romance",
+  "year": 2020,
+  "description": "Dois estranhos se apaixonam em uma cidade gelada.",
+  "coverUrl": "https://picsum.photos/200/300?random=99",
+  "isFavorite": false
+},
+{
+  "id": 22,
+  "title": "Amor em Paris",
+  "author": "Laura Venn",
+  "genre": "Romance",
+  "year": 2019,
+  "description": "Um encontro inesperado muda tudo.",
+  "coverUrl": "https://picsum.photos/200/300?random=100",
+  "isFavorite": false
+},
+
+{
+  "id": 23,
+  "title": "O Silêncio dos Inocentes",
+  "author": "Thomas Harris",
+  "genre": "Suspense",
+  "year": 1988,
+  "description": "Hannibal Lecter ajuda o FBI a capturar um assassino.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8231993-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 24,
+  "title": "Garota Exemplar",
+  "author": "Gillian Flynn",
+  "genre": "Suspense",
+  "year": 2012,
+  "description": "O desaparecimento de Amy divide uma cidade.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8165694-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 25,
+  "title": "A Sombra da Verdade",
+  "author": "Mark Jenson",
+  "genre": "Suspense",
+  "year": 2021,
+  "description": "Segredos enterrados voltam à tona após um crime.",
+  "coverUrl": "https://picsum.photos/200/300?random=101",
+  "isFavorite": false
+},{
+  "id": 1,
+  "title": "O Senhor dos Anéis: A Sociedade do Anel",
+  "author": "J.R.R. Tolkien",
+  "genre": "Fantasia",
+  "year": 1954,
+  "description": "A jornada inicial de Frodo para destruir o Um Anel.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8231856-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 2,
+  "title": "Harry Potter e a Pedra Filosofal",
+  "author": "J.K. Rowling",
+  "genre": "Fantasia",
+  "year": 1997,
+  "description": "A primeira aventura de Harry em Hogwarts.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/7984916-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 3,
+  "title": "O Nome do Vento",
+  "author": "Patrick Rothfuss",
+  "genre": "Fantasia",
+  "year": 2007,
+  "description": "A história de Kvothe contada por ele mesmo.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8235111-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 4,
+  "title": "Eragon",
+  "author": "Christopher Paolini",
+  "genre": "Fantasia",
+  "year": 2002,
+  "description": "A história do jovem que encontra um ovo de dragão.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/240726-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 5,
+  "title": "A Roda do Tempo: O Olho do Mundo",
+  "author": "Robert Jordan",
+  "genre": "Fantasia",
+  "year": 1990,
+  "description": "Um grupo de jovens descobre uma profecia perigosa.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/11153223-L.jpg",
+  "isFavorite": false
+},
+
+{
+  "id": 6,
+  "title": "Os Guardiões de Eldoria",
+  "author": "Lana Mirel",
+  "genre": "Fantasia",
+  "year": 2019,
+  "description": "Magos precisam impedir que uma entidade ancestral retorne.",
+  "coverUrl": "https://picsum.photos/200/300?random=91",
+  "isFavorite": false
+},
+{
+  "id": 7,
+  "title": "Reino Sombrio",
+  "author": "Darius Ventor",
+  "genre": "Fantasia",
+  "year": 2018,
+  "description": "Uma princesa luta contra forças necromânticas.",
+  "coverUrl": "https://picsum.photos/200/300?random=92",
+  "isFavorite": false
+},
+{
+  "id": 8,
+  "title": "A Canção das Runas",
+  "author": "Mira Solen",
+  "genre": "Fantasia",
+  "year": 2020,
+  "description": "Músicas mágicas capazes de moldar o mundo.",
+  "coverUrl": "https://picsum.photos/200/300?random=93",
+  "isFavorite": false
+},
+{
+  "id": 9,
+  "title": "Espadas de Orin",
+  "author": "Kailen Torak",
+  "genre": "Fantasia",
+  "year": 2016,
+  "description": "Guerreiros lendários despertam após séculos.",
+  "coverUrl": "https://picsum.photos/200/300?random=94",
+  "isFavorite": false
+},
+{
+  "id": 10,
+  "title": "Filhos do Dragão Celeste",
+  "author": "Ayumi Tanaka",
+  "genre": "Fantasia",
+  "year": 2021,
+  "description": "Irmãos descobrem sua linhagem dracônica.",
+  "coverUrl": "https://picsum.photos/200/300?random=95",
+  "isFavorite": false
+},
+
+{
+  "id": 11,
+  "title": "Duna",
+  "author": "Frank Herbert",
+  "genre": "Ficção Científica",
+  "year": 1965,
+  "description": "A ascensão de Paul Atreides em Arrakis.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8101354-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 12,
+  "title": "Neuromancer",
+  "author": "William Gibson",
+  "genre": "Ficção Científica",
+  "year": 1984,
+  "description": "O livro que criou o cyberpunk moderno.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/10587809-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 13,
+  "title": "Fundação",
+  "author": "Isaac Asimov",
+  "genre": "Ficção Científica",
+  "year": 1951,
+  "description": "A ciência que prevê o futuro da galáxia.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/11123684-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 14,
+  "title": "1984",
+  "author": "George Orwell",
+  "genre": "Distopia",
+  "year": 1949,
+  "description": "Um regime totalitário controla cada aspecto da vida.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/7222246-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 15,
+  "title": "Admirável Mundo Novo",
+  "author": "Aldous Huxley",
+  "genre": "Distopia",
+  "year": 1932,
+  "description": "Uma sociedade condicionada à felicidade obrigatória.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8771681-L.jpg",
+  "isFavorite": false
+},
+
+{
+  "id": 16,
+  "title": "Além das Estrelas",
+  "author": "Tarek Solis",
+  "genre": "Ficção Científica",
+  "year": 2020,
+  "description": "Uma nave encontra sinais alienígenas inesperados.",
+  "coverUrl": "https://picsum.photos/200/300?random=96",
+  "isFavorite": false
+},
+{
+  "id": 17,
+  "title": "Horizonte Mecânico",
+  "author": "Clara Venn",
+  "genre": "Ficção Científica",
+  "year": 2017,
+  "description": "Androides começam a desenvolver consciência.",
+  "coverUrl": "https://picsum.photos/200/300?random=97",
+  "isFavorite": false
+},
+{
+  "id": 18,
+  "title": "O Protocolo Ômega",
+  "author": "Rafael Morgens",
+  "genre": "Ficção Científica",
+  "year": 2022,
+  "description": "Uma experiência secreta ameaça a Terra.",
+  "coverUrl": "https://picsum.photos/200/300?random=98",
+  "isFavorite": false
+},
+
+{
+  "id": 19,
+  "title": "Orgulho e Preconceito",
+  "author": "Jane Austen",
+  "genre": "Romance",
+  "year": 1813,
+  "description": "Uma das histórias de amor mais famosas de todos os tempos.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8225269-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 20,
+  "title": "Como Eu Era Antes de Você",
+  "author": "Jojo Moyes",
+  "genre": "Romance",
+  "year": 2012,
+  "description": "A relação transformadora entre Louisa e Will.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8225631-L.jpg",
+  "isFavorite": false
+},
+
+{
+  "id": 21,
+  "title": "O Lago de Vidro",
+  "author": "Anna Bren",
+  "genre": "Romance",
+  "year": 2020,
+  "description": "Dois estranhos se apaixonam em uma cidade gelada.",
+  "coverUrl": "https://picsum.photos/200/300?random=99",
+  "isFavorite": false
+},
+{
+  "id": 22,
+  "title": "Amor em Paris",
+  "author": "Laura Venn",
+  "genre": "Romance",
+  "year": 2019,
+  "description": "Um encontro inesperado muda tudo.",
+  "coverUrl": "https://picsum.photos/200/300?random=100",
+  "isFavorite": false
+},
+
+{
+  "id": 23,
+  "title": "O Silêncio dos Inocentes",
+  "author": "Thomas Harris",
+  "genre": "Suspense",
+  "year": 1988,
+  "description": "Hannibal Lecter ajuda o FBI a capturar um assassino.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8231993-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 24,
+  "title": "Garota Exemplar",
+  "author": "Gillian Flynn",
+  "genre": "Suspense",
+  "year": 2012,
+  "description": "O desaparecimento de Amy divide uma cidade.",
+  "coverUrl": "https://covers.openlibrary.org/b/id/8165694-L.jpg",
+  "isFavorite": false
+},
+{
+  "id": 25,
+  "title": "A Sombra da Verdade",
+  "author": "Mark Jenson",
+  "genre": "Suspense",
+  "year": 2021,
+  "description": "Segredos enterrados voltam à tona após um crime.",
+  "coverUrl": "https://picsum.photos/200/300?random=101",
+  "isFavorite": false
+}
+
+  ]
+}
